@@ -6,9 +6,9 @@ Data Quality library for dwc:eventDate and other dwc:Event terms.
 
 Tools for working with dates in forms found in biodiversity data. This library provides a set of static methods for working with dwc:Event to evaluate the quality of temporal data expressed with Darwin Core terms.
 
-DOI: 10.5281/zenodo.166329 
+DOI: 10.5281/zenodo.596795
 
-[![DOI](https://zenodo.org/badge/70093157.svg)](https://zenodo.org/badge/latestdoi/70093157)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.596795.svg)](https://doi.org/10.5281/zenodo.596795)
 
 This library provides two classes each with a set of static methods which provide functions to support data quality control of date data in the context of biodiversity.  DateUtils provides a set of primitive methods for working with event date data, and DwCEventQC provides a wrapper set of annotated methods for making assertions about event date data in terms of the Fittness for Use Framework.  
 
